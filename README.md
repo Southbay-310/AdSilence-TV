@@ -1,2 +1,2 @@
-# AdSilence-TV
-Automatic commercial muting for Google TV
+# AdSilence TV 0.1
+Experimental Peacock accessibility diagnostic. Not compiled or tested. Upload project to a GitHub repository (including .github), run Build APK in Actions, download artifact and extract APK. To install via TV Downloader, host APK at a direct HTTPS URL you control. Enable accessibility for AdSilence TV; test mute, then watch Peacock with auto mute off and refresh diagnostic results. Enable automatic mute only if matches appear during ads. No internet permission; logs store counts only. Detection may fail with protected or inaccessible UI; mute may fail with external audio. Disable service if unexpected behavior occurs; use remote to unmute if needed. No support for other apps yet. Debug signing is for testing only.
